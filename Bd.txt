@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS hospital;
+USE hospital;
+
+CREATE TABLE IF NOT EXISTS fila (
+Id INT AUTO_INCREMENT PRIMARY KEY,
+Nome varchar(100) NOT NULL,
+Idade INT NOT NULL,
+prioridade int not null
+);
